@@ -1,1 +1,0 @@
-import{Tr as e,Xn as t}from"./src--tPdBUN2.js";import{w as n}from"./src-CXFqCkww.js";function r(){return t(e,{sx:{my:1},children:t(n,{})})}export{r as default};
