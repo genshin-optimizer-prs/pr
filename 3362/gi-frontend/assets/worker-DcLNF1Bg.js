@@ -11,4 +11,4 @@ ${m.join(``)}
 ${h.join(``)}
 out.sort((a,b)=>b.value-a.value).splice(${n})
 return out`;return Function(`candidates`,`m`,g)}let{port1:te,port2:ne}=new MessageChannel,{onMsg:re,step:ie}=$(e=>postMessage(e),()=>ne.postMessage(0));te.onmessage=ie,onmessage=({data:e})=>re(e)})();
-//# sourceMappingURL=goWorker-DcLNF1Bg.js.map
+//# sourceMappingURL=worker-DcLNF1Bg.js.map
