@@ -1,1 +1,0 @@
-import{Ar as e,tr as t}from"./src-BMuJ126b.js";import{w as n}from"./src-DSq_NFaL.js";function r(){return t(e,{sx:{my:1},children:t(n,{})})}export{r as default};
