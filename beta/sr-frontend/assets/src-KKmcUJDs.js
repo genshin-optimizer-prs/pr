@@ -1,0 +1,1 @@
+import{Qn as e,tr as t}from"./src-GYN_0Aza.js";import{t as n}from"./src-01y4apIB.js";import{a as r}from"./src-Dyzo7CFD.js";function i(){return t(e,{sx:{my:1},children:t(r,{sx:{display:`flex`,flexDirection:`column`,gap:2},children:t(n,{})})})}export{i as default};
