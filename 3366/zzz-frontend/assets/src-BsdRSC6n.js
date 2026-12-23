@@ -1,0 +1,2 @@
+import{Bd as e,Id as t,ad as n,af as r,t as i,tf as a,zd as o}from"./index-BHTCZ-oQ.js";function s(){return o(t,{sx:{my:1},children:e(a,{sx:{display:`flex`,flexDirection:`column`,gap:2},children:[o(r,{sx:{maxWidth:`50%`},children:o(n,{})}),o(i,{})]})})}export{s as default};
+//# sourceMappingURL=src-BsdRSC6n.js.map
