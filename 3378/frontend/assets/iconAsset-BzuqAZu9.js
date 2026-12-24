@@ -1,0 +1,1 @@
+import{r as e}from"./CharIconSideElement-CV1J1I4E.js";import{r as t}from"./src-DZbmAEj1.js";function n(n,r,i){let a=e(n,r),o=t(n,`icon`,r);return i&&a?a:o||``}export{n as t};
