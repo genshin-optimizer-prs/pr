@@ -1,1 +1,0 @@
-import{Ar as e,tr as t}from"./src-CQ2EqMJz.js";import{w as n}from"./src-Clfp9OSo.js";function r(){return t(e,{sx:{my:1},children:t(n,{})})}export{r as default};

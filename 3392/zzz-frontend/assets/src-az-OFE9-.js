@@ -1,0 +1,2 @@
+import{Bd as e,Td as t,Wd as n,Wu as r,n as i,t as a,wd as o,xd as s}from"./index-DU5ahUBw.js";function c(){return o(s,{sx:{my:1},children:t(e,{sx:{display:`flex`,flexDirection:`column`,gap:2},children:[t(n,{sx:{display:`grid`,gap:1,gridTemplateColumns:{xs:`1fr`,md:`repeat(2, minmax(0, 1fr))`}},children:[o(r,{}),o(a,{})]}),o(i,{})]})})}export{c as default};
+//# sourceMappingURL=src-az-OFE9-.js.map
